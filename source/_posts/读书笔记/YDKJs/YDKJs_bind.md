@@ -1,9 +1,15 @@
 ---
 title: bind 与 softbind
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:00:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- this
+- 绑定
 ---
-
 #### Function.prototype.bind(..)
 
 > 1.创建新的包装函数——忽略当前 this,并把提供的对象绑定到 this. 2.可把除第一个参数（第一个用于绑定 this）外的其他都传给下层的函数（这种技术称为“部分应用”，是“柯里化”的一种）。

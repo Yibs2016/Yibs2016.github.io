@@ -1,9 +1,14 @@
 ---
 title: 生成器
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:05:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- 生成器
 ---
-
 #### 生成器就是一类特殊的函数
 
 > 可以一次或多次启动和停止

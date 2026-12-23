@@ -1,16 +1,22 @@
+# OS / editor
 .DS_Store
 Thumbs.db
+.idea/
+.github/
+
+# Hexo
 db.json
 *.log
 node_modules/
 public/
 .deploy*/
-.idea
-.github/
-page/
-lib/
-js/
-css/
-images/
-archives/
-2021/
+
+# 生成的站点产物（仅根目录，避免误忽略 source/_posts 下的同名目录）
+/page/
+/lib/
+/js/
+/css/
+/images/
+/archives/
+/2021/
+/2022/

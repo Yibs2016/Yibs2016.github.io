@@ -4,8 +4,8 @@
 
 # Site
 title: 当世界年纪小
-subtitle:
-description: grow up
+subtitle: 前端学习笔记
+description: 记录前端学习与成长的技术笔记
 author: Yibs
 language: zh-Hans
 timezone: 
@@ -31,9 +31,9 @@ skip_render:
 new_post_name: :title.md # File name of new posts
 default_layout: post
 titlecase: false # Transform title into titlecase
-external_link: 
-  enable: true 
-field: site # Apply to the whole site
+external_link:
+  enable: true
+  field: site # Apply to the whole site
 filename_case: 0
 render_drafts: false
 post_asset_folder: true

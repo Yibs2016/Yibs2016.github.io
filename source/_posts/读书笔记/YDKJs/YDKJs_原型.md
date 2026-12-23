@@ -1,9 +1,14 @@
 ---
 title: [[Prototype]]
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:01:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- 原型
 ---
-
 #### [[Prototype]]
 
 > js 对象的内置属性

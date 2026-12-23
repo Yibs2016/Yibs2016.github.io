@@ -1,9 +1,14 @@
 ---
 title: 行为委托
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:06:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- 面向对象
 ---
-
 #### class
 
 ```js

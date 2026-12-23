@@ -1,6 +1,12 @@
 ---
-title: lerna 
-categories: 工程化
+title: lerna
+date: 2022-01-29 10:00:00
+categories:
+- 工程化
+tags:
+- Lerna
+- Monorepo
+- 前端工程化
 ---
 ### 原理
 1. 找出变更(当前分支commit对比最近tag)

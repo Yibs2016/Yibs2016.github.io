@@ -1,1 +1,52 @@
 // Custom styles.
+
+// 全局字体渲染
+body
+  -webkit-font-smoothing antialiased
+  -moz-osx-font-smoothing grayscale
+
+// 文章标题
+.posts-expand .post-title
+  font-weight 600
+  letter-spacing .5px
+
+// 正文链接
+.post-body p a
+  border-bottom 1px dashed #fc6423
+  transition color .2s, border-color .2s
+  &:hover
+    color #fc6423
+    border-bottom-color transparent
+
+// 引用块
+.post-body blockquote
+  border-left 4px solid #fc6423
+  background #fdf6f2
+  padding 10px 16px
+  border-radius 4px
+  color #555
+
+// 代码块
+.post-body pre
+  border-radius 6px
+  box-shadow 0 2px 8px rgba(0, 0, 0, .06)
+
+// 行内代码
+.post-body code
+  padding 2px 5px
+  border-radius 3px
+  background #f5f5f5
+  color #c7254e
+
+// 图片
+.post-body img
+  border-radius 6px
+  box-shadow 0 2px 12px rgba(0, 0, 0, .1)
+
+// 侧边栏站点标题
+.site-title
+  letter-spacing 2px
+
+// 首页文章摘要底部留白
+.posts-expand .post-meta
+  margin-top 12px

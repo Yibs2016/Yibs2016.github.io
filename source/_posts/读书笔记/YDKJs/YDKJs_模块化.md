@@ -1,9 +1,15 @@
 ---
 title: 模块
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:04:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- 模块化
+- 闭包
 ---
-
 #### 两个必要条件
 
 > 1. 外部封闭函数，该函数至少被调用 1 次

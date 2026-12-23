@@ -1,6 +1,12 @@
 ---
 title: npm
-categories: 工程化
+date: 2022-01-29 10:01:00
+categories:
+- 工程化
+tags:
+- npm
+- Node.js
+- 前端工程化
 ---
 ### NPM Node Package Manager，包管理和分发工具，方便开发者下载、安装、上传以及管理已经安装的包。
 > 使用 npm 来管理的 javascript 项目一般都有一个package.json文件。它定义了这个项目所依赖的各种包，以及项目的配置信息（比如名称、版本、依赖等元数据）。

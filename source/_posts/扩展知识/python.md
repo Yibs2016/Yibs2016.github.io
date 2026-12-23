@@ -1,7 +1,11 @@
 ---
 title: python
+date: 2021-01-06 10:10:00
+categories:
+- 扩展知识
+tags:
+- Python
 ---
-
 ### input() 这个内建函数的功能是接收用户的键盘输入，而后将其作为字符串返回
 
 ### print(\*objects, sep=' ', end='\n', file=sys.stdout, flush=True)

@@ -1,9 +1,14 @@
 ---
 title: 对象
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:02:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- 对象
 ---
-
 #### 属性描述符
 
 ```js

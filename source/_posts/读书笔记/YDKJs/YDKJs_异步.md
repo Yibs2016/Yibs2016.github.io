@@ -1,9 +1,15 @@
 ---
 title: 异步
-categories: 
-- [读书笔记, YDKJs]
+date: 2021-01-06 10:03:00
+categories:
+- 读书笔记
+- YDKJs
+tags:
+- JavaScript
+- YDKJs
+- Promise
+- 异步
 ---
-
 #### 链式流程 Promise 固有特性
 
 > function reject(){} 处理异步拒绝的决议 catch 能捕获包括语法错误在内的所有错误
